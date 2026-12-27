@@ -3,7 +3,7 @@
 
 package:
   name: r-sweater
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e0e027b3c14a1df93543e1b36925ba072f67edb6fcb994ee0897ce9dadac0a2c
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
